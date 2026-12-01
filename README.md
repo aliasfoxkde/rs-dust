@@ -77,6 +77,12 @@ Each run saves its configuration, metrics, a validation-selected `best.pt`, and
 `result.json` containing the selected checkpoint's test loss. Use a new output
 directory for each run. Data, checkpoints, and logs are stored locally.
 
+## Documentation
+
+The research, implementation map, performance plan, and phase-based task list are
+indexed in [`docs/README.md`](docs/README.md). Start there before changing the
+training algorithm or proposing performance claims.
+
 ## License
 
 Released under the [MIT License](LICENSE).
